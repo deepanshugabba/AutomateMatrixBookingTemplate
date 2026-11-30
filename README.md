@@ -39,15 +39,14 @@ You can obtain these secrets from the Matrix Booking website by following these 
 
 > Once set up, the repository schedules 7 days ahead, so you must manually book seats for the next 7 days.
 
-### Optional Secrets (For Telegram Status Alerts)
+### Optional Secrets (For Gmail Status Alerts)
 
-- **`AUTOBOOKING_TELEGRAM_BOT_TOKEN`**: Obtain this from the @botfather Telegram bot by creating a new bot using the `/newbot` command.
-- **`AUTOBOOKING_TELEGRAM_CHAT_ID`**: Your Telegram user ID. You can retrieve this from any user info bot, such as @UserX_RoBot.
+Every run emails its result (success or failure) to your own Gmail address.
 
-![img.png](imgs/img.png)
+- **`AUTOBOOKING_GMAIL_ADDRESS`**: Your Gmail address, for example `you@gmail.com`.
+- **`AUTOBOOKING_GMAIL_APP_PASSWORD`**: A Google App Password, not your normal password. Turn on 2-Step Verification for the account, then create one at https://myaccount.google.com/apppasswords.
 
-
-> **Important:** After creating your bot, send it any message. This step is crucial to ensure that the bot is eligible to send you messages.
+If the address is not set, the result is only printed in the workflow log. A failed booking or check-in also marks the workflow run as failed.
 
 
 ---
